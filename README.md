@@ -1,6 +1,6 @@
 # eco-by-different
 
-System performance, encoding and compression optimization.
+Zero-dependency Windows utilities. Maximum efficiency using only what’s already built into your OS.
 
 ---
 
