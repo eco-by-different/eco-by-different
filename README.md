@@ -9,7 +9,7 @@ Zero-dependency Windows utilities. Maximum efficiency using only what’s alread
 ### Little Stream Detector (LSD)
 
 - https://github.com/eco-by-different/Little-Stream-Detector
-- Native Matroska, WebM, MP4, M4V ,MOV and AVI parsing
+- Native Matroska, WebM, MP4, M4V ,MOV, AVI and IVF parsing
 - Native XviD, AVC/H.264, HEVC/x265, VVC/H.266, VP8/9, AV1 and AV2 analysis
 - Native PCM, MP3, AAC, AC-3, and E-AC-3 audio analysis.
 - Frame-level QP asd DRF statistics
